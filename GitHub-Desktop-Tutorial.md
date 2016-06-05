@@ -35,3 +35,6 @@ If you commit any further changes to the branch you've submitted the pull reques
 If you want to commit changes while you have outstanding pull requests, or if you want to work on multiple features at the same time, you will want to use branches. To do this, click the branch icon (in the top left of the non-sidebar window), and give it a name. For a beginner, I recommend creating a branch called "development" for changes you are working on, and use the branch "master" for changes you are ready to have included in the project (directions on that are below). If you're working on more than one feature at a time, I recommend a branch for each feature.
 
 These are the basics. Let me know if you have any questions, think I made a mistake, etc!
+
+##More Information
+The official getting started page: https://help.github.com/desktop/guides/getting-started/
