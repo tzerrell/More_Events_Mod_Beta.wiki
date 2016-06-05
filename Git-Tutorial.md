@@ -1,6 +1,6 @@
 This is a tutorial for using git to contribute to the More Events Mod. If you prefer to use the command line, want a more streamlined workflow, or are interested in a significantly larger repertoire of features than is available through GitHub Desktop, then directly using git is for you.
 
-This is a fairly minimal introduction, intended to get you the basics to use git for our project as quickly as possible. It does not give you enough background to deal with the problems that will inevitably crop up. When they do come up, feel free to ask me questions. If you want a tutorial that will actually teach you git (rather than just the commands for doing the basic things we use on our project), I recommend reading [chapter 2 of this online book](https://git-scm.com/book/en/v2/).
+This is a rather minimal introduction, intended to get you the basics to use git for our project as quickly as possible. It does not give you enough background to deal with the problems that will inevitably crop up. When they do come up, feel free to ask me questions. If you want a tutorial that will actually teach you git (rather than just the commands for doing the basic things we use on our project), I recommend reading [chapter 2 of this online book](https://git-scm.com/book/en/v2/).
 
 ##GitHub Account
 If you do not already have a GitHub account, create one at https://github.com/join. Once you have an account, you should create a *fork* of the main project by going to https://github.com/VonMourn/More_Events_Mod_Beta while logged in and clicking the "Fork" button at the top right.
