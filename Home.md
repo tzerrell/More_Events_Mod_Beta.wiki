@@ -1,7 +1,7 @@
 Welcome! This wiki documents a variety of import information for the More Events Mod team.
 
 #Status
-* See what work is happening and marvel at what we've completed on the [[Feature Status|feature-status]] page.
+* Check what work is happening and marvel at what we've completed on the [[Feature Status|feature-status]] page.
 * Go to the [[Member Status|member-status]] page to tell us what you're working on and see what your colleagues are up to.
 * The [[Idea List|idea-list]] describes various ideas we have yet to implement.
 
