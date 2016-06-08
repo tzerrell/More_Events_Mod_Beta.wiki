@@ -2,7 +2,6 @@ Welcome! This wiki documents a variety of important information for the More Eve
 
 #Status
 * Check what work is happening and marvel at what we've completed on the [[Feature Status|feature-status]] page.
-* Go to the [[Member Status|member-status]] page to tell us what you're working on and see what your colleagues are up to.
 * The [[Idea List|idea-list]] describes various ideas we have yet to implement.
 * If you need to coordinate with team members but don't know with who or if you need a decision by someone with authority, use the [[Team Leaders|team-leaders]] list to see who to contact.
 
