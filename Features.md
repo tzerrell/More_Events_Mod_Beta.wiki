@@ -31,10 +31,10 @@ _Type? - by Deltasquid, Tuttu, and Malthus_
 TODO: Describe
 #Localisations
 ##Spanish
-_by KaoruS_
+_by KaoruS_  
 We have a complete Spanish translation for one of our stable versions (1.2?), and KaoruS is continuing to translate new writing as we produce it.
 ##French
-_by Tuttu_
+_by Tuttu_  
 Tuttu has said he will begin French translation.
 #Needs Fixes
 ##Ephialtes Worm 
