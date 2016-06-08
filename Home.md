@@ -4,6 +4,7 @@ Welcome! This wiki documents a variety of import information for the More Events
 * Check what work is happening and marvel at what we've completed on the [[Feature Status|feature-status]] page.
 * Go to the [[Member Status|member-status]] page to tell us what you're working on and see what your colleagues are up to.
 * The [[Idea List|idea-list]] describes various ideas we have yet to implement.
+* If you need to coordinate with team members but don't know with who or if you need a decision by someone with authority, use the [[Team Leaders|team-leaders]] list to see who to contact.
 
 #Guides
 * If you are a beginner to both git and GitHub, I recommend [[getting started with GitHub Desktop|github-desktop-tutorial]]. If you plan on using some of the advanced functionality of git, you may prefer to [[get started with git directly|git-tutorial]].
