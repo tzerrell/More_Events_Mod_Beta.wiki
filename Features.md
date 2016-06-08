@@ -1,7 +1,4 @@
 # Completed
-##Ephialtes Worm 
-_Crisis - By Mourn_  
-A parasitic worm that takes control of the host's brain has infected the empire. How will the player deal with a threat that could be anyone?
 ##Black Hole
 _Anomaly - By deezee and ShiroKitsune_  
 Science ship detects strange readings from a black hole, what could they be?
@@ -32,3 +29,9 @@ TODO: Describe and break into separate entries.
 ##Pilgrimage
 _Type? - by Deltasquid, Tuttu, and Malthus_  
 TODO: Describe
+#Needs Fixes
+##Ephialtes Worm 
+_Crisis - By Mourn_  
+A parasitic worm that takes control of the host's brain has infected the empire. How will the player deal with a threat that could be anyone?
+#In Progress
+TODO
