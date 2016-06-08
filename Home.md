@@ -1,4 +1,4 @@
-Welcome! This wiki documents a variety of import information for the More Events Mod team.
+Welcome! This wiki documents a variety of important information for the More Events Mod team.
 
 #Status
 * Check what work is happening and marvel at what we've completed on the [[Feature Status|feature-status]] page.
