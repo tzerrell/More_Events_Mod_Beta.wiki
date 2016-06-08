@@ -29,9 +29,45 @@ TODO: Describe and break into separate entries.
 ##Pilgrimage
 _Type? - by Deltasquid, Tuttu, and Malthus_  
 TODO: Describe
+#Localisations
+##Spanish
+_by KaoruS_
+We have a complete Spanish translation for one of our stable versions (1.2?), and KaoruS is continuing to translate new writing as we produce it.
+##French
+_by Tuttu_
+Tuttu has said he will begin French translation.
 #Needs Fixes
 ##Ephialtes Worm 
 _Crisis - By Mourn_  
 A parasitic worm that takes control of the host's brain has infected the empire. How will the player deal with a threat that could be anyone?
 #In Progress
-TODO
+##Ellusive Carcosa
+_Idea by P_aul_  
+_Writing by Briv_  
+_Coding by P_aul_  
+A sequence that sends the player on a chase for mythical creature that probably doesn’t even exist… Only to learn about its true nature - an extradimensional “memetic” being that rewrites information about itself. We’ve made it as irritating as gas giant inhabitants in vanilla but there are pretty good rewards for people who can get through all the special projects and misleading information.
+###Progress
+90% coding done, needs extensive testing, bugfixing, some stuff that should work isn’t atm
+###Testing
+no one atm (not available on github yet)
+##Ancient Robots
+_Idea by Malthus_
+_Writing by Malthus_
+_Scripting by binaryFerret_
+<Will get a summary from Malthus>
+###Progress
+The idea and writing side of the project have been provided by Malthus. binaryFerret has only just taken on this event, and will update on progress once progress on scripting has been started.
+###Testing
+N/A as currently not available.
+###Migratory Flock
+_by Sorta_
+Additional information needed
+###Lost Protegé
+_Idea by [Frogshackle](http://steamcommunity.com/workshop/filedetails/discussion/690089574/357286663692373059/?ctp=2#c357287304429563593)_
+_Code by LamilLerran_
+_Writing Not Yet Claimed!_
+You discover that your species was partially uplifted by a fallen empire back in their glory days.
+###Progress
+The initiating event is coded, but much work on the followups is still needed.
+###Testing
+No testing beyond "test code as you write it" has been done (or is appropriate yet).
