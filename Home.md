@@ -1,3 +1,13 @@
-Welcome! This wiki is for guides and suggestions I have for people working on the More Events Mod for Stellaris.
+Welcome! This wiki documents a variety of import information for the More Events Mod team.
 
+#Status
+* See what work is happening and marvel at what we've completed on the [[Feature Status|feature-status]] page.
+* Go to the [[Member Status|member-status]] page to tell us what you're working on and see what your colleagues are up to.
+* The [[Idea List|idea-list]] describes various ideas we have yet to implement.
+
+#Guides
 * If you are a beginner to both git and GitHub, I recommend [[getting started with GitHub Desktop|github-desktop-tutorial]]. If you plan on using some of the advanced functionality of git, you may prefer to [[get started with git directly|git-tutorial]].
+
+#Links
+* Google docs: [Ideas](https://docs.google.com/document/d/1igEqM6MdmBvup2nlzy1GL6rLj1GYyFOJPN7_AFPopIo), [Current work](https://docs.google.com/document/d/17ZMmXMUX8tGsipq0isZrATXYyCJgqTx3p9TXwjmLFLw), [Roles](https://docs.google.com/document/d/1azxd5PthjnIHmAGID7AgFG2ghwQvJKScr6XvC841sGA), [Anomaly Writing](https://docs.google.com/document/d/18mmeUjJSsvviRNUKifmr_tTFcpy2s6FsdziwOFREZ2s)
+* Community discussion: the [Paradox forum thread](https://forum.paradoxplaza.com/forum/index.php?threads/mod-more-events-mod.935866/) and the [Steam Workshop mod page](http://steamcommunity.com/sharedfiles/filedetails/?id=690089574).
