@@ -5,7 +5,7 @@ _Idea by Squid_
 Democratic crusaders set up NGOs on your planets which attract some of your pops into pro-democracy factions in oligarchies and autocracies, but also provide energy, mineral, and food bonuses. If you refuse the NGOs they instead send intelligence agents to sow chaos.
 
 #First Contact Warriors
-_Idea by squid_
+_Idea by squid_  
 Honorbound warriors declare a first contact war if you handle the contact events poorly (or are forced into the bad choices by specific ethos) but are only trying to Humiliate you, which is one of the Fallen Empire war goals that Expanded War Demands enables for everyone and which just imposes an influence and happiness penalty for a while.
 
 #Scientific Exploration
