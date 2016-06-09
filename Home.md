@@ -1,6 +1,7 @@
 Welcome! This wiki documents a variety of important information for the More Events Mod team.
 
 #Status
+* Looking for something to do? Take a look at [[Suggested Tasks|suggested-tasks]]!
 * Check what work is happening and marvel at what we've completed on the [[Feature Status|Features]] page.
 * The [[Idea List|idea-list]] describes various ideas we have yet to implement.
 * If you need to coordinate with team members but don't know with who or if you need a decision by someone with authority, use the [[Team Leaders|team-leaders]] list to see who to contact.
