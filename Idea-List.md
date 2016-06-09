@@ -92,8 +92,8 @@ A single star system in a Fallen Empire’s territory (possibly military isolati
 
 ##Simple Anomalies
 _Ideas by LamilLerran_  
-Various simple anomalies. Might find any/all of the following (no need to code/write more than one at a time unless you want to)
-* Derelict structures on asteroid
+Various simple anomalies. 
+* Derelict structures on asteroid. Might find any/all of the following (no need to code/write more than one at a time unless you want to)
   * Purpose unknown, could salvage a few minerals +minerals
   * Purpose unknown, interesting composition +engineering tech
   * Purpose unknown, large functional power source, +energy generation on asteroid
