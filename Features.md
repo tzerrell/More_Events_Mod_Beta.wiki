@@ -30,6 +30,7 @@ TODO: Describe and break into separate entries.
 _Type? - by Deltasquid, Tuttu, and Malthus_  
 TODO: Describe
 #Localisations
+Note that, at least at the moment, we can pretty much always use more people translating.
 ##Spanish
 _by KaoruS_  
 We have a complete Spanish translation for one of our stable versions (1.2?), and KaoruS is continuing to translate new writing as we produce it.
