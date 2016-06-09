@@ -91,15 +91,15 @@ _Idea by Briv_
 A single star system in a Fallen Empire’s territory (possibly military isolationists alone) is designated as the crisis system at the start of the game. If by any means the star system is lost by the Fallen Empire, the entire galaxy will receive a warning (“You fools don’t know what you’ve unleashed”) and the crisis will begin. The star will begin spawning ships with never-before-seen plasma weapons and shields and soon various other random stars will begin doing so as well, heralding the invasion force of the Star Folk. A means to stop them diplomatically should be available.
 
 ##Simple Anomalies
-_Ideas by LamilLerran_
-Various simple anomalies.
+_Ideas by LamilLerran_  
+Various simple anomalies. Might find any/all of the following (no need to code/write more than one at a time unless you want to)
 * Derelict structures on asteroid
-** Purpose unknown, could salvage a few minerals +minerals
-** Purpose unknown, interesting composition +engineering tech
-** Purpose unknown, large functional power source, +energy generation on asteroid
-** Small warp loop, novel, predicted to sustain for 2.6 billion years, +physics
-** Strange warp tech, not enough survived to understand full purpose, but could give theoretical insights, +physics generation
-** Structures wrecked beyond salvage our understanding, but some biological matter left behind fascinated our xenobiologist, +society tech generation on asteroid
+  * Purpose unknown, could salvage a few minerals +minerals
+  * Purpose unknown, interesting composition +engineering tech
+  * Purpose unknown, large functional power source, +energy generation on asteroid
+  * Small warp loop (think pendulum but with short range ftl), novel, predicted to sustain for 2.6 billion years, +physics
+  * Strange warp tech, not enough survived to understand full purpose, but could give theoretical insights, +physics generation
+  * Structures wrecked beyond salvage our understanding, but some biological matter left behind fascinated our xenobiologist, +society tech generation on asteroid
 * A sealed room is filled with nanobots which break down useless stone and spit out the trace vulnerable minerals it contains, +mineral generation
 * Deep in catacombs, a trove of fossils from many worlds. It will take decades for paleontologists to sort through this, or a collector would pay a fortune +energy or +society tech generation
 
