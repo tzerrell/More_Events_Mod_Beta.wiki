@@ -100,7 +100,7 @@ Various simple anomalies.
   * Small warp loop (think pendulum but with short range ftl), novel, predicted to sustain for 2.6 billion years, +physics
   * Strange warp tech, not enough survived to understand full purpose, but could give theoretical insights, +physics generation
   * Structures wrecked beyond salvage our understanding, but some biological matter left behind fascinated our xenobiologist, +society tech generation on asteroid
-* A sealed room is filled with nanobots which break down useless stone and spit out the trace vulnerable minerals it contains, +mineral generation
+* A sealed room is filled with nanobots which break down useless stone and spit out the trace valuable minerals it contains, +mineral generation
 * Deep in catacombs, a trove of fossils from many worlds. It will take decades for paleontologists to sort through this, or a collector would pay a fortune +energy or +society tech generation
 
 
