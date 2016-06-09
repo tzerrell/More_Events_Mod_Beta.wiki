@@ -60,12 +60,12 @@ The idea and writing side of the project have been provided by Malthus. binaryFe
 ###Testing
 N/A as currently not available.
 ##Migratory Flock
-_by Sorta_
+_by Sorta_  
 Additional information needed
 ##Lost Protegé
-_Idea by [Frogshackle](http://steamcommunity.com/workshop/filedetails/discussion/690089574/357286663692373059/?ctp=2#c357287304429563593)_
-_Code by LamilLerran_
-_Writing Not Yet Claimed!_
+_Idea by [Frogshackle](http://steamcommunity.com/workshop/filedetails/discussion/690089574/357286663692373059/?ctp=2#c357287304429563593)_  
+_Code by LamilLerran_  
+_Writing Not Yet Claimed!_  
 You discover that your species was partially uplifted by a fallen empire back in their glory days.
 ###Progress
 The initiating event is coded, but much work on the followups is still needed.
