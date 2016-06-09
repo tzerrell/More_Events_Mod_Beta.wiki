@@ -51,9 +51,9 @@ A sequence that sends the player on a chase for mythical creature that probably 
 ###Testing
 no one atm (not available on github yet)
 ##Ancient Robots
-_Idea by Malthus_
-_Writing by Malthus_
-_Scripting by binaryFerret_
+_Idea by Malthus_  
+_Writing by Malthus_  
+_Scripting by binaryFerret_  
 <Will get a summary from Malthus>
 ###Progress
 The idea and writing side of the project have been provided by Malthus. binaryFerret has only just taken on this event, and will update on progress once progress on scripting has been started.
