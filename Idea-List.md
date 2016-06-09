@@ -1,22 +1,20 @@
-Looking for something to do? Here are some ideas that you could start working on making real. If you do start working on one of these, you should _at least_ claim your role in it here (so others know not to do it themselves). Better still, move it to the in progress section of the features page to make it easier for all of us to find what's being worked on.
+Looking for something to do? Here are some ideas that you could start working on making real. If you do start working on one of these, you should _at least_ claim your role in it here (so others know not to do it themselves). Better still, move it to the in progress section of the features page to make it easier for all of us to find what's being worked on and what its status is.
 
-#NGO Proselytizers
+Note that the titles are sometimes quickly written by whoever put the idea into the wiki, and they may not be a good reflection of the intent of the idea's author and/or may be inappropriate for use as the actual event title.
+
+#Unclaimed Ideas
+##NGO Proselytizers
 _Idea by Squid_  
 Democratic crusaders set up NGOs on your planets which attract some of your pops into pro-democracy factions in oligarchies and autocracies, but also provide energy, mineral, and food bonuses. If you refuse the NGOs they instead send intelligence agents to sow chaos.
 
-#First Contact Warriors
+##First Contact Warriors
 _Idea by squid_  
 Honorbound warriors declare a first contact war if you handle the contact events poorly (or are forced into the bad choices by specific ethos) but are only trying to Humiliate you, which is one of the Fallen Empire war goals that Expanded War Demands enables for everyone and which just imposes an influence and happiness penalty for a while.
 
-#Scientific Exploration
-_Idea by - squid_  
+##Scientific Exploration
+_Idea by squid_  
 Erudite explorers demand scientific access to a specific object on your homeworld with unique properties. Materialists won't care, but the object is sacred to spiritualists and allowing access would upset your spiritualist pops.
 
-#????
-Idea by - squid
-Code - dibs by Deezee, 
-wait what I thought Deezee was a writer, I already wrote this one - Sorta
-Migratory flocks send pops to one of your planets whether you like it or not. Obviously, xenophobes get to be assholes here while xenophiles celebrate. This is kind of a large effect but migratory flock is a very rare personality type.(edytowane)
 
 #Honor Duels
 _Idea by squid_  
@@ -30,11 +28,6 @@ A Decadent Hierarchy invites your ambassadors to a hedonistic multi-course gourm
 _Idea by squid_  
 Slaving Despots are implicated in the mysterious disappearances of the crews of several freighters, suspected to have been abducted.
 
-#Catalog of You
-_Idea by squid_  
-_Code by Sorta_  
-Erudite Explorers want to send researchers through your systems to catalog your history, culture, and planetary biospheres.
-
 #No Trespassing
 _Idea by squid_  
 Xenophobic Isolationists aggressively boot a few frontier settlers out of their land, generating some tension.
@@ -42,11 +35,6 @@ Xenophobic Isolationists aggressively boot a few frontier settlers out of their 
 #The Good Ones
 _Idea by squid_  
 An independent researcher approaches you wanting to study your race to prove to his people that aliens aren't all horrible. You have different responses and possible outcomes based on your own ethos, from a xenophobic alliance where you see each other as one of the good ones with a perma relationship boost to them losing xenophobia or it upgrading to fanatic when the researcher realizes you ARE all monsters
-
-#Science Survey Chains
-_Idea by - P_aul_  
-_Code - dibs by P_aul_  
-Early event chains to give science ships more stuff to do (simmilar to habitable planets -> specimen procurement chain), current ideas is analyzing stars (DONE) and toxic planets
 
 #Pawn Starshop
 _Idea by P_aul_  
@@ -94,11 +82,6 @@ The terror of the wilds - The already dangerous fauna of a colony is growing mor
 
 One of the many ideas that I have to implement event chains that deal with tile blockers, to remove the traditional clear button way
 
-#Hell Weapons
-_Idea by El Whoop_  
-_Code El Whoop_  
-It's dark and the hell is hot - The recent discovery, which allowed us to make weapons that draw energies from other universes is great, but is it really that safe? And from what place are these energies really drawn? With so much questions we might just literally find hell on the doorstep of our galaxy, with daemons and such
-
 #Out of Limbo
 _idea by Noggy_  
 There's a survey event called "In Limbo" in vanilla, where you can download neural images of an extinct species. As far as I know, this is never brought up again. I expected you'd be able to download their memories to robots once your AI technology is advanced enough? Perhaps you can add an event where you can do that if you have done the survey and later unlock synths
@@ -106,3 +89,25 @@ There's a survey event called "In Limbo" in vanilla, where you can download neur
 #Summary for the Star Folk Crisis
 _Idea by Briv_  
 A single star system in a Fallen Empire’s territory (possibly military isolationists alone) is designated as the crisis system at the start of the game. If by any means the star system is lost by the Fallen Empire, the entire galaxy will receive a warning (“You fools don’t know what you’ve unleashed”) and the crisis will begin. The star will begin spawning ships with never-before-seen plasma weapons and shields and soon various other random stars will begin doing so as well, heralding the invasion force of the Star Folk. A means to stop them diplomatically should be available.
+
+#Claimed Ideas
+##Hell Weapons
+_Idea by El Whoop_  
+_Code El Whoop_  
+It's dark and the hell is hot - The recent discovery, which allowed us to make weapons that draw energies from other universes is great, but is it really that safe? And from what place are these energies really drawn? With so much questions we might just literally find hell on the doorstep of our galaxy, with daemons and such
+
+##Science Survey Chains
+_Idea by - P_aul_  
+_Code - dibs by P_aul_  
+Early event chains to give science ships more stuff to do (simmilar to habitable planets -> specimen procurement chain), current ideas is analyzing stars (DONE) and toxic planets
+
+##Catalog of You
+_Idea by squid_  
+_Code by Sorta_  
+Erudite Explorers want to send researchers through your systems to catalog your history, culture, and planetary biospheres.
+
+##Migratory Flocks Migrate
+_Idea by - squid_  
+Code - dibs by Deezee, 
+wait what I thought Deezee was a writer, I already wrote this one - Sorta
+Migratory flocks send pops to one of your planets whether you like it or not. Obviously, xenophobes get to be assholes here while xenophiles celebrate. This is kind of a large effect but migratory flock is a very rare personality type.
