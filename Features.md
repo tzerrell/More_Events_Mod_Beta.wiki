@@ -73,3 +73,8 @@ You discover that your species was partially uplifted by a fallen empire back in
 The initiating event is coded, but much work on the followups is still needed.
 ###Testing
 No testing beyond "test code as you write it" has been done (or is appropriate yet).
+##Asteroid Weapon
+_Idea by ???_  
+_Code by asnys_  
+_Writing by shockedsystem_  
+An anomaly to find a weaponized asteroid.
