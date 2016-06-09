@@ -9,7 +9,7 @@ _Idea by squid_
 Honorbound warriors declare a first contact war if you handle the contact events poorly (or are forced into the bad choices by specific ethos) but are only trying to Humiliate you, which is one of the Fallen Empire war goals that Expanded War Demands enables for everyone and which just imposes an influence and happiness penalty for a while.
 
 #Scientific Exploration
-_Idea by - squid_
+_Idea by - squid_  
 Erudite explorers demand scientific access to a specific object on your homeworld with unique properties. Materialists won't care, but the object is sacred to spiritualists and allowing access would upset your spiritualist pops.
 
 #????
