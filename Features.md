@@ -59,10 +59,10 @@ _Scripting by binaryFerret_
 The idea and writing side of the project have been provided by Malthus. binaryFerret has only just taken on this event, and will update on progress once progress on scripting has been started.
 ###Testing
 N/A as currently not available.
-###Migratory Flock
+##Migratory Flock
 _by Sorta_
 Additional information needed
-###Lost Protegé
+##Lost Protegé
 _Idea by [Frogshackle](http://steamcommunity.com/workshop/filedetails/discussion/690089574/357286663692373059/?ctp=2#c357287304429563593)_
 _Code by LamilLerran_
 _Writing Not Yet Claimed!_
