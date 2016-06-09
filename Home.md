@@ -1,5 +1,5 @@
 Welcome! This wiki documents a variety of important information for the More Events Mod team.
-
+Edit
 #Status
 * Looking for something to do? Take a look at [[Suggested Tasks|suggested-tasks]]!
 * Check what work is happening and marvel at what we've completed on the [[Feature Status|Features]] page.
