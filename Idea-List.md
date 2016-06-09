@@ -1,4 +1,4 @@
-Looking for something to do? Here are some ideas that you could start working on making real. If you do start working on one of these, you should _at least_ claim your role in it here (so others know not to do it themselves). Better still, move it to the in progress section of the features page to make it easier for all of us to find what's being worked on and what its status is.
+Looking for something to do? Here are some ideas that you could start working on making real. If you do start working on one of these, you should _at least_ claim your role in it here (so others know not to do it themselves). Better still, move it to the [[in progress section of the features page|Features#in-progress]] to make it easier for all of us to find what's being worked on and what its status is.
 
 Note that the titles are sometimes quickly written by whoever put the idea into the wiki, and they may not be a good reflection of the intent of the idea's author and/or may be inappropriate for use as the actual event title.
 
