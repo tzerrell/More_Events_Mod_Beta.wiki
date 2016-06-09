@@ -4,7 +4,8 @@ _Anomaly - By deezee and ShiroKitsune_
 Science ship detects strange readings from a black hole, what could they be?
 ##Demon Ship
 _Anomaly - By Malthus/Elimdur and Mourn_  
-A ship that traveled to hell and back.
+A ship that traveled to hell and back.  
+_An [event flowchart](https://drive.google.com/file/d/0BwDuqTBhjNwxQU5NczJ2OWczTkk/view?usp=sharing) is available for this event_
 ##Star Survey
 _Exploration Event - by P_aul, Infel, and Malthus/Elimdur_  
 Our scientists study different star types.
