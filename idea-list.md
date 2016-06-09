@@ -1,15 +1,18 @@
-NGO Proselytizers
+Looking for something to do? Here are some ideas that you could start working on making real. If you do start working on one of these, you should _at least_ claim your role in it here (so others know not to do it themselves). Better still, move it to the in progress section of the features page to make it easier for all of us to find what's being worked on.
+
+#NGO Proselytizers
 _Idea by Squid_  
 Democratic crusaders set up NGOs on your planets which attract some of your pops into pro-democracy factions in oligarchies and autocracies, but also provide energy, mineral, and food bonuses. If you refuse the NGOs they instead send intelligence agents to sow chaos.
 
-First Contact Warriors
+#First Contact Warriors
 _Idea by squid_
 Honorbound warriors declare a first contact war if you handle the contact events poorly (or are forced into the bad choices by specific ethos) but are only trying to Humiliate you, which is one of the Fallen Empire war goals that Expanded War Demands enables for everyone and which just imposes an influence and happiness penalty for a while.
 
-Scientific Exploration
+#Scientific Exploration
 _Idea by - squid_
 Erudite explorers demand scientific access to a specific object on your homeworld with unique properties. Materialists won't care, but the object is sacred to spiritualists and allowing access would upset your spiritualist pops.
 
+#????
 Idea by - squid
 Code - dibs by Deezee, 
 wait what I thought Deezee was a writer, I already wrote this one - Sorta
