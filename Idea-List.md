@@ -16,45 +16,45 @@ _Idea by squid_
 Erudite explorers demand scientific access to a specific object on your homeworld with unique properties. Materialists won't care, but the object is sacred to spiritualists and allowing access would upset your spiritualist pops.
 
 
-#Honor Duels
+##Honor Duels
 _Idea by squid_  
 Honorbound Warriors challenge your first-contact teams to a friendly ritualized duel. Alternately: Honorbound Warriors get involved in violent skirmishes with colonists and miners in the border systems, but their diplomats insist there are no hard feelings and the fights are strictly friendly.
 
-#Slavish Feast
+##(S)lavish Feast
 _Idea by squid_  
 A Decadent Hierarchy invites your ambassadors to a hedonistic multi-course gourmet feast catered by an army of slaves.
 
-#Press Gangs
+##Press Gangs
 _Idea by squid_  
 Slaving Despots are implicated in the mysterious disappearances of the crews of several freighters, suspected to have been abducted.
 
-#No Trespassing
+##No Trespassing
 _Idea by squid_  
 Xenophobic Isolationists aggressively boot a few frontier settlers out of their land, generating some tension.
 
-#The Good Ones
+##The Good Ones
 _Idea by squid_  
 An independent researcher approaches you wanting to study your race to prove to his people that aliens aren't all horrible. You have different responses and possible outcomes based on your own ethos, from a xenophobic alliance where you see each other as one of the good ones with a perma relationship boost to them losing xenophobia or it upgrading to fanatic when the researcher realizes you ARE all monsters
 
-#Pawn Starshop
+##Pawn Starshop
 _Idea by P_aul_  
 - Cuttin' Me Own Respiratory Organ Xenodibbler - a telemarketing style merchant who sells junk (or not). Fun part is you never know what you get. Things to sell: minerals (semirandom number for static price), crashed science ship (can have 0 - 5 survey data), research data (random boost to your research), a "brand new" ship (maybe civilian junk, very basic corvette or low chance for high-tech corvette) one more thing he could sell - small rodents on a stick (advertized as delicacy in four star clusters)
 
-#Secondhand Starshop
+##Secondhand Starshop
 _Idea by Squid_  
 _Followup to P_aul's idea about Cuttin' Me Own Respiratory Organ Xenodibbler_  
 -As for xenodibbler, I thought having him offer the player "The Battleship I found crashed on [planet_name]" for a fairly high amount of energy credits. When you buy it, it spawns a corvette for you named "The Battleship"
 -an event some months later has you contact him again "about the alleged battleship" where you can argue for a refund or start an event chain to hunt down his office
 it should only be possible if you bought some stuff from him previously.
 
-#Timey Wimey Anomaly Category
+##Timey Wimey Anomaly Category
 _Idea by P_aul_  
 Timey wimey anomaly category:  
 *a message from the future points to research boosts
 *a powerful ship enclosed in dimentional pocket, sent to help the player fight off powerful enemy, after beating said enemy player sends it back in time
 *tardis in black hole orbit (without explicitly naming it tardis or mentioning DW in descritpions
 
-#Galactic Cup
+##Galactic Cup
 _Idea by Squid & P_aul_  
 Organising a Galactic Cup kind of thing where decide on what sort of competition it will be, like a ball game, or some sort of martial arts, or chess and you invite all known countries or just your neighbours, and depending on the dominant species' trait,s they fare better or worse (an intelligent species has a higher chance of winning the chess cup, a strong species a higher chance for a martial arts cup, etc.)
 maybe ending with the possibility of organising the same event every 10/20 years
@@ -64,29 +64,29 @@ Also, maybe it could trigger an event during preparations where you can decide w
 and if you decide to cheat, you get a research project on a planet or asteroid for a rare mineral or liquid or w/e that you use in the drugs you'll give your team
 we could also make side events like problems during preparation, alien civilians protesting you being the organizer due to ethics, and choice how much do you spend on openning ceremony
 
-#Solar Inhabitants
+##Solar Inhabitants
 _Idea by Roarian_  
 I've been thinking that an interesting crisis could be solar inhabitants. Scientists discover that there's something alive and responsive inside stars, where nothing can get at it, and depending on your own ethics you might befriend them (and trade minerals and stuff via special projects for something of theirs), destroy them (are novas a thing?) or maybe worship them (spiritualist?)
 
-#Superweapons
+##Superweapons
 _Idea by originally P_aul, multiple iterations_  
 Superweapons - either as ancient relic you find as a series of events or special tech that you can only obtain after event chain but develop afterwards. Usage could completely destroy planet (if possible) or change it's type to barren/molten/tomb world, or just clean the surface (kill all pops and building... or maybe JUST pops?) Either way even having access to it should give large negative opinion modifier and actually using it makes everyone your sworn enemy (-1000 opinion). Furthermore to keep things balanced it should be super lategame (crissi level) should stop working after one use or give everyone else their own nuclear arsenal if someone uses it... Actually there's enough ideas to make two or three different superweapons.(edytowane)
 
-#Proud Warriors
+##Proud Warriors
 _Idea by El Whoop_  
 Proud Warriors - a group of exiles from beyond this galaxy asks for a refuge. They are very militaristic and xenophile, will help with military stuff (reduced recuitment costs for example) but unless you are militaristic too the tensions will grow (if you are you may get some positive event down the line)
 
-#The Terror of the Wilds
+##The Terror of the Wilds
 _Idea by - El Whoop_  
 The terror of the wilds - The already dangerous fauna of a colony is growing more and more dangerous each day. You can move away the center of the colony, possibly leaving some buildings  to their fate, along with letting the wildlife ravage these areas, creating tile blockers, or declare a hunt, risking losing pops, but having a chance to deal with the wildlife or even domesticate it and study it. 
 
 One of the many ideas that I have to implement event chains that deal with tile blockers, to remove the traditional clear button way
 
-#Out of Limbo
+##Out of Limbo
 _idea by Noggy_  
 There's a survey event called "In Limbo" in vanilla, where you can download neural images of an extinct species. As far as I know, this is never brought up again. I expected you'd be able to download their memories to robots once your AI technology is advanced enough? Perhaps you can add an event where you can do that if you have done the survey and later unlock synths
 
-#Summary for the Star Folk Crisis
+##Summary for the Star Folk Crisis
 _Idea by Briv_  
 A single star system in a Fallen Empire’s territory (possibly military isolationists alone) is designated as the crisis system at the start of the game. If by any means the star system is lost by the Fallen Empire, the entire galaxy will receive a warning (“You fools don’t know what you’ve unleashed”) and the crisis will begin. The star will begin spawning ships with never-before-seen plasma weapons and shields and soon various other random stars will begin doing so as well, heralding the invasion force of the Star Folk. A means to stop them diplomatically should be available.
 
