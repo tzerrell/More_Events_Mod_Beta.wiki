@@ -12,6 +12,6 @@ To figure out what an event is named, you can look at the `id =` line of the cod
     mem_brainworm_event.1.name:0 "Strange Biosphere Analysed"
 you would guess (correctly) that the name is `mem_brainworm_event.1`.
 
-To figure out what an anomaly category is named, you can look at the `key =` line of the code defining the event (in the file common/anomalies/mem_anomaly_categories.txt). If you're just looking at a localization file, look for something with the name "[something]_category"; for example,
+To figure out what an anomaly category is named, you can look at the `key =` line of the code defining the anomaly category (in the file common/anomalies/mem_anomaly_categories.txt). If you're just looking at a localization file, look for something with the name "[something]_category"; for example,
     mem_brainworm_category:0 "Strange Biosphere"
 is the line telling you to use `mem_brainworm_category` as the anomaly name to place this anomaly category.
