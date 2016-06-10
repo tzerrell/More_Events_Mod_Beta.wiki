@@ -1,4 +1,7 @@
-
+_Idea by deezee_  
+_Writing by deezee_  
+_Coding Not Yet Claimed!_  
+Discover an abandoned observation post above a tomb world.
 
 #The Orbit of a Dead World
 **Event Description:** While investigating [insert name here], our scientists found a strange satellite orbiting this tomb world. Our scientists would like to investigate more closely.
