@@ -78,3 +78,8 @@ _Idea by ???_
 _Code by asnys_  
 _Writing by shockedsystem_  
 An anomaly to find a weaponized asteroid.
+##[[Tomb World Observation Post|anomaly:tomb-world-observation-post]]
+_Idea by deezee_  
+_Writing by deezee_  
+_Coding Not Yet Claimed!_   
+Tie this anomaly to the presence of a Benevolent Observer Fallen Empire. Discover an abandoned observation post above a tomb world.
