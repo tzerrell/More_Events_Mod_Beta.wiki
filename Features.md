@@ -21,6 +21,16 @@ A star visible from homeworld is now a blackhole.
 ##Lost Zoo
 _Anomaly - by shockedsystem and LamilLerran_  
 A self-sustaining underground zoo beneath ruins.
+##Asteroid Weapon
+_Idea by ???_  
+_Code by asnys_  
+_Writing by shockedsystem_  
+An anomaly to find a weaponized asteroid.
+##Crashed Object
+_Idea by ???_  
+_Code by asnys_  
+_Writing by shockedsystem_  
+An anomaly to find a crashed object on an asteroid.
 ##Science Convention
 _Type? - by PossessedLemon, binaryferret, and Briv_  
 TODO: description
@@ -73,11 +83,6 @@ You discover that your species was partially uplifted by a fallen empire back in
 The initiating event is coded, but much work on the followups is still needed.
 ###Testing
 No testing beyond "test code as you write it" has been done (or is appropriate yet).
-##Asteroid Weapon
-_Idea by ???_  
-_Code by asnys_  
-_Writing by shockedsystem_  
-An anomaly to find a weaponized asteroid.
 ##[[Tomb World Observation Post|anomaly:-tomb-world-observation-post]]
 _Idea by deezee_  
 _Writing by deezee_  
