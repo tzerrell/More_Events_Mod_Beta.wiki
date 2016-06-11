@@ -12,5 +12,6 @@ Welcome! This wiki documents a variety of important information for the More Eve
 * Learn [[how to test our mod|testing-tutorial]] using the Stellaris console
 
 #Links
+* Syntax highlighting: [Sublime](https://github.com/Zednosius/StellarisSublime), [Notepad++](https://forum.paradoxplaza.com/forum/index.php?threads/notepad-stellaris-syntax-highlighting-file.938758/)
 * Google docs: [Ideas](https://docs.google.com/document/d/1igEqM6MdmBvup2nlzy1GL6rLj1GYyFOJPN7_AFPopIo), [Current work](https://docs.google.com/document/d/17ZMmXMUX8tGsipq0isZrATXYyCJgqTx3p9TXwjmLFLw), [Anomaly Writing](https://docs.google.com/document/d/18mmeUjJSsvviRNUKifmr_tTFcpy2s6FsdziwOFREZ2s)
 * Community discussion: the [Paradox forum thread](https://forum.paradoxplaza.com/forum/index.php?threads/mod-more-events-mod.935866/) and the [Steam Workshop mod page](http://steamcommunity.com/sharedfiles/filedetails/?id=690089574).
